@@ -1,0 +1,39 @@
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+button:hover {
+    background: lightgreen;
+}
+
+button:focus {
+    outline: 2px dashed green;
+}
+
+
+input:focus {
+    border: 2px solid blue;
+}
+
+input:disabled {
+    background: #eee;
+    color: gray;
+}
+
+input:checked {
+    outline: 2px solid orange;
+}
+
+ul li:first-child {
+    color: red;
+}
+
+ul li:last-child {
+    color: green;
+}
